@@ -1,0 +1,10 @@
+
+/* 
+    Created on : Jan 8, 2026, 9:57:19 AM
+    Author     : Nuhail
+*/
+body {font-family: sans-serif; margin: 40px; }
+nav a {margin-right: 15px; text-decoration: none; color: #007BFF; }
+nav a:hover {text-decoration: underline; }
+input, textarea, button { padding: 5px; margin: 5px 0; }
+h1, h2 { color: #333; }
